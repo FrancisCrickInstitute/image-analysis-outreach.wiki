@@ -4,7 +4,7 @@
 
 The learning objective for the colour detectives activity, was to understand how three primary colours can be combined to make different colours on a digital screen. 
 
-![Colour detectives](Users/pearsoj/Documents/Guthub_imageanalysis/colour_detectives.jpg)
+![Colour detectives](Users/pearsoj/Documents/Guthub_imageanalysis/colour_detectives.png)
 
 ## Step by Step Instructions
 
