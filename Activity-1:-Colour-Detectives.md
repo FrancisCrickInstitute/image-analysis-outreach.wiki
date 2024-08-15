@@ -10,7 +10,7 @@ The colour detectives activity was built to take 10-15 minutes in total.
 
 ## Step by Step Instructions
 
-1. Demonstrate how to use the colour slider tool
+### 1. Demonstrate how to use the colour slider tool
 
 The primary school we worked with had school ipads available for the students to use, where we loaded the website for the colour slider tool on each ipad ready for them to use. The students worked in pairs or individually, depending on the size of the class and the number of ipads available at the time.
 
@@ -26,13 +26,13 @@ The primary school we worked with had school ipads available for the students to
 
 After the students have had some time to get used to the slider tool, we introduced some colours for them to make. 
 
-2. Making set colours
+### 2. Making set colours
 
 ![Making set colours](Users/pearsoj/Documents/Guthub_imageanalysis/colours_map.png)
 
 *Ask the students to make some specific colours, and for key stage 2 students you could ask them to read out the RGB vales for the colour they make. For our activity, we asked the students to make colours from a world map, which linked to the arctic ice activity we were doing.*
 
-3. Making their favourite colour!
+### 3. Making their favourite colour!
 
 Finally, the students were encouraged to make their favourite colour, or to make the colour of their favourite cartoon character that they would watch on TV or in a film. 
 
