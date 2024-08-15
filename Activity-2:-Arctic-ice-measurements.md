@@ -16,7 +16,14 @@ The primary school we worked with had school ipads available for the students to
 
 [Arctic ice measurement website](https://franciscrickinstitute.github.io/image-analysis-grid/)
 
-*Demonstrate that by selecting a square/pixel it turns red, and then the square counter will provide a sum of all the squares that have been selected.*
+*Instructions on how to use the square/pixel counting tool are displayed on the right hand side of the website. Demonstrate that the images have been split into a series of squares, which we call pixels.*
+
+![Pixels](Users/pearsoj/Documents/Guthub_imageanalysis/pixels.png)
+
+*When you select a pixel with your mouse it turns red, and then the square counter will provide a sum of all the squares that have been selected.*
+
+![Pixel selection](Users/pearsoj/Documents/Guthub_imageanalysis/pixel_selection.png)
+
 
 
 
