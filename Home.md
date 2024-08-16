@@ -1,6 +1,6 @@
 ## Welcome to the image-analysis-outreach wiki! **Way of making this a home page and links to pages?**
 
-Find step by step instructions for activity 1 (Colour Detectives) and activity 2 (Arctic Ice Measurements).
+Find step by step instructions for [[activity 1 (Colour Detectives)|Activity 1:-Colour-Detectives]] and activity 2 (Arctic Ice Measurements).
 
 Alternatively, find a wiki on how to adapt these image analysis workshops to suit your own interests, and create your very own workshop.
 
