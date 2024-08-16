@@ -31,9 +31,3 @@ We allowed the students some time to get used to the slider tool, then we introd
 Finally, the students were encouraged to make their favourite colour, or to make the colour of their favourite cartoon character.
 
 When the activity was finished, the website could be refreshed and the colour slider tool was reset for the next group of students. 
-
-
-
-
-
-
