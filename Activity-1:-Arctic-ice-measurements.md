@@ -1,13 +1,11 @@
 
 ## Background
 
-The learning objective was to measure how much the arctic ice had declined over time, by counting pixels on NASA satellite images. 
-
-![Arctic ice measurments](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Activity1_measure_sea_ice.png)
-
-The website was built to enable students to select the squares 'pixels' that contain the structure of interest, which in this case was white arctic ice.
+The learning objective was to measure how much the arctic ice had declined over time, by counting pixels on NASA satellite images of the arctic ice. 
 
 The activity was built to take 10-15 minutes in total.
+
+![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Activity1_measure_sea_ice.png)
 
 ## Step by Step Instructions
 
