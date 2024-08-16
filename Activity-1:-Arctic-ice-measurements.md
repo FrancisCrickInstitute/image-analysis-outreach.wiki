@@ -1,5 +1,4 @@
 
-
 ## Background
 
 The learning objective was to use image analysis to measure how much the arctic ice had declined over time, using NASA satellite images. 
