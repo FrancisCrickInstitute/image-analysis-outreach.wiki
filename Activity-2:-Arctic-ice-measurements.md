@@ -1,28 +1,36 @@
 ## Background
 
-The learning objective was to use image analysis to measure how much the arctic ice had declined over time, using NASA satellite images. 
+The learning objective was to understand how three primary colours can be combined to make different colours on a digital screen, demonstrating RGB.
 
-![Arctic ice measurements](Users/pearsoj/Documents/Guthub_imageanalysis/Activity1_measure_sea_ice.png)
+The colour detectives activity was built to take 10-15 minutes in total.
 
-The website was built to enable students to select the squares 'pixels' that contain the structure of interest, which in this case was white arctic ice.
-
-The activity was built to take 10-15 minutes in total.
+![Colour detectives](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Colour_detectives.png)
 
 ## Step by Step Instructions
 
-### 1. Demonstrate how to use the website tool to count the number of pixels that contain white arctic sea ice
+### 1. Demonstrate how to use the colour slider tool
 
-The primary school we worked with had school ipads available for the students to use, where we loaded the website for the arctic ice measurements on each ipad ready for them to use. The students worked in pairs or individually, depending on the size of the class and the number of ipads available at the time.
+The primary school we worked with had school ipads available, and we loaded the [colour slider tool website](https://xdl.github.io/rgb-colour-slider/) on each ipad ready for the start of each activity. The students worked in pairs or individually, depending on the size of the class and the number of ipads available at the time.
 
-[Arctic ice measurement website](https://franciscrickinstitute.github.io/image-analysis-grid/)
+![Colour Sliders](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/colour_sliders_activity.png)
 
-*Instructions on how to use the square/pixel counting tool are displayed on the right hand side of the website. Demonstrate that the images have been split into a series of squares, which we call pixels.*
+*Demonstrate that by moving a colour slider from left to right you can change the brightness of the colour from 0 to 255. The higher the number the brighter/ more saturated the colour is.*
 
-![Pixels](Users/pearsoj/Documents/Guthub_imageanalysis/pixels.png)
+*Adjusting the brightness for multiple colours allows you to combine red green and blue to make any RGB colour. The centre panel shows the colour you have made.*
 
-*When you select a pixel with your mouse it turns red, and then the square counter will provide a sum of all the squares that have been selected.*
+We allowed the students some time to get used to the slider tool, then we introduced some colours for them to make. 
 
-![Pixel selection](Users/pearsoj/Documents/Guthub_imageanalysis/pixel_selection.png)
+### 2. Making set colours
+
+![Making set colours](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Colours_map.png)
+
+*Ask the students to make some colours, and for key stage 2 students you could also ask them to read out the RGB vales for the colour they make. For our activity, we asked the students to make colours from a world map, which linked to the arctic ice activity we were doing.*
+
+### 3. Making their favourite colour!
+
+Finally, the students were encouraged to make their favourite colour, or to make the colour of their favourite cartoon character.
+
+When the activity was finished, the website could be refreshed and the colour slider tool was reset for the next group of students. 
 
 
 
