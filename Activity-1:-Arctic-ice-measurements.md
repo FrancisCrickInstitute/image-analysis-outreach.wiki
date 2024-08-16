@@ -3,7 +3,7 @@
 
 The learning objective was to use image analysis to measure how much the arctic ice had declined over time, using NASA satellite images. 
 
-![Arctic ice measurements](Users/pearsoj/Documents/Guthub_imageanalysis/Activity1_measure_sea_ice.png)
+![Arctic ice measurments](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Activity1_measure_sea_ice.png)
 
 The website was built to enable students to select the squares 'pixels' that contain the structure of interest, which in this case was white arctic ice.
 
