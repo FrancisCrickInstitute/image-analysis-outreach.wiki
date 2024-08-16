@@ -1,7 +1,7 @@
 
 ## Background
 
-The learning objective was to use image analysis to measure how much the arctic ice had declined over time, using NASA satellite images. 
+The learning objective was to measure how much the arctic ice had declined over time, by counting pixels on NASA satellite images. 
 
 ![Arctic ice measurments](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Activity1_measure_sea_ice.png)
 
