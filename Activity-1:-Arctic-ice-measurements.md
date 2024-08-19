@@ -23,4 +23,8 @@ The primary school we worked with had school iPads available for the students to
 
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/All_pixels_selected.png)
 
-*When you have completed selecting all the pixels that are half full of Arctic ice, the total number of pixels you have selected will be displayed on the right hand side, under square counter. Repeat this measurement on all of the Arctic ice satellite images, and write down your answers on the worksheet.* 
+*When you have completed selecting all the pixels that are half full of Arctic ice, the total number of pixels you have selected will be displayed on the right hand side, under square counter. Write down your answer on the worksheet. Once you have repeated this measurement on all of the Arctic ice satellite images, you can work out if there is a trend in the data, is the Arctic ice declining over time?* 
+
+![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Arctic_ice_measurement_worksheet_table.png)
+
+
