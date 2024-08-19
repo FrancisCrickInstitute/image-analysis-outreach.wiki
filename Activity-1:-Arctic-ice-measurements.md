@@ -19,12 +19,18 @@ The primary school we worked with had school iPads available for the students to
 
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/pixel_selection.png)
 
-*The aim of this exercise is to select the image pixels that are at least half full of white Arctic ice. When you click on a pixel it will turn red.* 
+*Demonstrate the aim of this exercise is to select the image pixels that are at least half full of white Arctic ice. When you click on a pixel it will turn red.* 
 
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/All_pixels_selected.png)
 
-*When you have completed selecting all the pixels that are half full of Arctic ice, the total number of pixels you have selected will be displayed on the right hand side, under square counter. Write down your answer on the worksheet. Once you have repeated this measurement on all of the Arctic ice satellite images, you can work out if there is a trend in the data, is the Arctic ice declining over time?* 
+*When you have selecting all the pixels that are half full of Arctic ice, the total number of pixels you have selected will be displayed on the right hand side, under square counter. Write down your answer on the worksheet. Once you have repeated this measurement on all of the Arctic ice satellite images, you can work out if there is a trend in the data. Is the Arctic ice declining over time?* 
 
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Arctic_ice_measurement_worksheet_table.png)
+
+When the Arctic ice measurements were complete, the students were asked to refresh the website, ready for the next class of students. The students were then asked to gather at the front of the class to wrap up this activity.
+
+ 
+
+Refresh the page ready for the next group of students 
 
 
