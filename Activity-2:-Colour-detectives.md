@@ -10,7 +10,7 @@ The colour detectives activity was built to take 10-15 minutes in total.
 
 ### 1. Demonstrate how to use the colour slider tool
 
-The primary school we worked with had school ipads available, and we loaded the [colour slider tool website](https://xdl.github.io/rgb-colour-slider/) on each ipad ready for the start of each activity. The students worked in pairs or individually, depending on the size of the class and the number of ipads available at the time.
+The primary school we worked with had school iPads available, and we loaded the [colour slider tool website](https://xdl.github.io/rgb-colour-slider/) on each iPad ready for the start of each activity. The students worked in pairs or individually, depending on the size of the class and the number of iPads available at the time.
 
 ![Colour Sliders](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/colour_sliders_activity.png)
 
