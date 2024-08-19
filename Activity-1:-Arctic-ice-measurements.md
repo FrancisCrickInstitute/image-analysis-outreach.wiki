@@ -20,3 +20,7 @@ The primary school we worked with had school iPads available for the students to
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/pixel_selection.png)
 
 *The aim of this exercise is to select the image pixels that are at least half full of white Arctic ice. When you click on a pixel it will turn red.* 
+
+![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/All_pixels_selected.png)
+
+*When you have completed selecting all the pixels that are half full of Arctic ice, the total number of pixels you have selected will be displayed on the right hand side, under square counter. Repeat this measurement on all of the Arctic ice satellite images, and write down your answers on the worksheet.* 
