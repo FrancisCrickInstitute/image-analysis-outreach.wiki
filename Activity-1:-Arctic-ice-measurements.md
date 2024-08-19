@@ -21,20 +21,16 @@ The primary school we worked with had school iPads available for the students to
 
 *Demonstrate the aim of this exercise is to select the image pixels that are at least half full of white Arctic ice. When you click on a pixel it will turn red.* 
 
+### 2. Count the number of pixels that contain Arctic ice in a series of Satellite images. 
+
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/All_pixels_selected.png)
 
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Arctic_ice_measurement_worksheet_table.png)
 
 *When you have selecting all the pixels that are half full of Arctic ice, the total number of pixels you have selected will be displayed on the right hand side, under square counter. Write down your answer on the worksheet. Once you have repeated this measurement on all of the Arctic ice satellite images, you can work out if there is a trend in the data. Is the Arctic ice declining over time?* 
 
+### 3. Learn how computer tools can measure the Arctic ice for us. 
+
 ![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/Computer_ice_measurement.png)
 
 *When the Arctic ice measurement activity was complete, the students were asked to refresh the website, ready for the next class. The students were then asked to gather at the front of the class. To finish activity 1, demonstrate the macro written to analyse the surface area of Arctic ice in an image analysis platform called Fiji Image J, which can analyse the same images accurately in under one minute. As scientists we use computer tools like this to analyse images for us.*
-
-
-
-
-
-
-
-
