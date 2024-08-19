@@ -1,7 +1,7 @@
 
 ## Background
 
-The learning objective was to measure how much the arctic ice had declined over time, by counting pixels on NASA satellite images of the north pole. 
+The learning objective was to measure how much the Arctic ice had declined over time, by counting pixels on NASA satellite images of the north pole. 
 
 The activity was built to take 10-15 minutes in total.
 
@@ -9,6 +9,14 @@ The activity was built to take 10-15 minutes in total.
 
 ## Step by Step Instructions
 
-### 1. Demonstrate how to use the website tool to count the number of pixels that contain white arctic sea ice
+### 1. Demonstrate how to use the online tool to count the number of pixels that contain Arctic ice
 
-The primary school we worked with had school ipads available for the students to use, where we loaded the website for the arctic ice measurements on each ipad ready for them to use. The students worked in pairs or individually, depending on the size of the class and the number of ipads available at the time.
+The primary school we worked with had school iPads available for the students to use, where we loaded the [online tool for measuring arctic sea ice](https://franciscrickinstitute.github.io/image-analysis-grid/) on each iPad ready for them to use. The students worked in pairs or individually, depending on the size of the class and the number of iPads available at the time.
+
+![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/pixels.png)
+
+*The online tool contains a series of satellite images of the north pole, showing the coverage of Arctic ice from 1983 to 2023. The series of images are named by their year, and displayed on the right hand side of the image. The satellite images have a grid over them indicating the pixels. Select your first satellite image, by clicking on the year on the right hand side of the image.*
+
+![Arctic ice measurements](https://github.com/FrancisCrickInstitute/image-analysis-outreach/blob/main/docs/images/pixel_selection.png)
+
+*The aim of this exercise is to select the image pixels that are at least half full of white Arctic ice. 
